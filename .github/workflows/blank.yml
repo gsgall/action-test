@@ -10,4 +10,4 @@ on:
 
 jobs:
   ci:
-    uses: gsgall/test_workflows/blank.yml@c4b1649
+    uses: gsgall/test_workflows/.github/workflows/blank.yml@c4b1649
